@@ -30,7 +30,7 @@
 
 | 服务 | 接入方式 | 适接 |
 |---|---|---|
-| 飞书 | 官方 CLI（larksuite/cli，含 MCP 与 Skill）：在飞书开放平台建自建应用取凭据 | 🟢 |
+| 飞书 | 已接通验证并投入生产（自建应用＋事件订阅），接入说明见 CATALOG A4 的飞书实例；官方 CLI（larksuite/cli）为另一条可选路线 | ✅ 已验证 |
 | 金山文档 | 官方 Skill（kdocs-app/kdocs-skill）：WPS 个人账号授权 | 🟢 |
 | 语雀 | 官方 MCP（yuque/yuque-mcp-server）：需语雀 Token，接口能力与会员等级相关 | 🟡 |
 | QQ 邮箱 | 官方 Skill（Tencent/AgentlyMail）：QQ 邮箱账号授权 | 🟢 |
