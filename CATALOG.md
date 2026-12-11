@@ -149,8 +149,6 @@
 | HowToCook 今天吃什么（custom.howtocook） | 322 道菜的开源菜谱库：按人数与忌口荐菜、排一周菜单并给采购清单 | 🆓 本地数据库运行，免 Key | 按人数荐一组菜并生成采购清单 |
 | 八字排盘（custom.bazi） | 四柱八字排盘与黄历查询（趣味类） | 🆓 社区 MCP 本地离线运行，免 Key | 排一次盘返回完整四柱 |
 | Cat Facts / TheCatAPI / OpenTDB | 猫知识、猫图、trivia 题库（闲聊调味） | 🆓 免 Key 为主（TheCatAPI 品种端点需免费 Key：https://thecatapi.com ） | 各拉一次 |
-| Apify（custom.apify） | 云端爬虫 Actor 平台：跑现成 Actor 抓公开平台数据，结果落 dataset 读回 | 🔑 https://console.apify.com 取 API Token 存保险库；按次/按量计费，跑前先看 Actor 的计价与预估上限 | 跑一个小 Actor 并读回 dataset |
-| TikHub（custom.tikhub） | 短视频平台数据 API（抖音等）：搜索、详情、评论 | 🔑 平台注册取 Key 存保险库，按次计费；余额低时先预警再跑批量 | 一次关键词搜索返回真实条目 |
 | Trakt（custom.trakt） | 观影历史与评分同步/审计 | 🔑 自建 PKCE 应用（只需 client_id），设备码式手动授权 | 拉一次观看历史 |
 | Markmap（custom.markmap） | Markdown 一键转交互式思维导图 HTML | 🆓 社区 MCP 本地运行，免凭据 | 转一份 Markdown 并打开导图 |
 
